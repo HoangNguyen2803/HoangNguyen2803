@@ -1,8 +1,7 @@
-
-<h1 align="center">👋 Xin chào! Tôi là Hoàng</h1>
+# 👋 Xin chào! Tôi là Hoàng
 
 <p align="center">
-  <strong>🤖 AI Agent &nbsp;•&nbsp; 🔐 Cybersecurity &nbsp;•&nbsp; ⚙️ Automation</strong>
+  <strong>🤖 AI Agent • 🔐 Cybersecurity • ⚙️ Automation</strong>
 </p>
 
 <p align="center">
@@ -21,216 +20,159 @@
 
 👋 Tôi là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng** tại **Trường Đại học Gia Định (GDU)**.
 
-💻 Tôi yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển các giải pháp công nghệ thông qua việc học hỏi, thử nghiệm và xây dựng dự án thực tế.
+💻 Yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển giải pháp công nghệ.
 
-🤖 Hiện tại, tôi tập trung tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity** — đặc biệt là cách kết hợp AI với công cụ, quy trình tự động hóa và cơ chế kiểm soát an toàn.
+🤖 Hiện đang tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity**.
 
-Tôi quan tâm đến việc xây dựng các hệ thống có thể:
+🎯 Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm thực tế và tạo ra những hệ thống hữu ích, đáng tin cậy.
 
-**Analyze → Plan → Use Tools → Execute → Monitor → Human Oversight**
+**Analyze → Plan → Execute → Monitor → Improve**
 
-🎯 Mục tiêu của tôi là từng bước phát triển năng lực kỹ thuật, xây dựng portfolio thực tế và tạo ra những sản phẩm công nghệ hữu ích, đáng tin cậy và an toàn.
-
-<p align="center">
-  <i>Learn → Build → Experiment → Improve.</i>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-Một số dự án tiêu biểu thể hiện những lĩnh vực tôi đang học tập và phát triển.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI Agent System
-
-Xây dựng trợ lý AI có khả năng điều phối tác vụ, sử dụng công cụ và hỗ trợ quy trình xử lý nhiều bước.
-
-**Key Concepts**
-- Agent orchestration
-- LLM & tool calling
-- Multi-step workflows
-- Human approval
-- Permission control
-
-**Status:** In Development
-
-**Tech:** Python · LLM · Automation
-
-<!-- TODO: Thay URL bên dưới bằng repository thực tế -->
-[View Repository](https://github.com/HoangNguyen2803/REPLACE_WITH_AI_AGENT_REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Python PDF Malware Scanner
-
-Phát triển công cụ kiểm tra tệp PDF nhằm hỗ trợ phát hiện các dấu hiệu đáng ngờ thông qua phân tích cấu trúc và các chỉ báo bảo mật.
-
-**Key Concepts**
-- PDF structure analysis
-- Suspicious pattern detection
-- Entropy-based warnings
-- YARA integration
-- Security reporting
-
-**Status:** Project Development
-
-**Tech:** Python · PyMuPDF · YARA
-
-<!-- TODO: Thay URL bên dưới bằng repository thực tế -->
-[View Repository](https://github.com/HoangNguyen2803/REPLACE_WITH_PDF_SCANNER_REPO)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⛓️ Blockchain Evidence Integrity
-
-Nghiên cứu ứng dụng smart contract để ghi nhận và hỗ trợ kiểm tra tính toàn vẹn của chứng cứ số.
-
-**Key Concepts**
-- Evidence registration
-- Integrity verification
-- Smart contracts
-- Blockchain testing
-
-**Status:** In Development
-
-**Tech:** Solidity · Hardhat · JavaScript
-
-<!-- TODO: Thay URL bên dưới bằng repository thực tế -->
-[View Repository](https://github.com/HoangNguyen2803/REPLACE_WITH_BLOCKCHAIN_REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Network & Security Labs
-
-Thực hành cấu hình hạ tầng mạng, quản trị hệ thống và kiểm thử bảo mật trong môi trường lab được kiểm soát.
-
-**Key Concepts**
-- VLAN & inter-VLAN routing
-- Network services
-- Windows Server administration
-- Security testing
-- Lab documentation
-
-**Status:** Hands-on Learning
-
-**Tech:** Networking · Windows Server · Linux
-
-</td>
-</tr>
-</table>
+<p align="center"><i>Learn → Build → Experiment → Improve.</i></p>
 
 ---
 
 ## 🌱 Currently Learning
 
-| Area | Learning Focus |
-|---|---|
-| 🤖 AI Engineering | AI Agents, LLM, Tool Calling, Agentic Workflows |
-| ⚙️ Automation | Python scripting, APIs, workflow automation |
-| 🔐 Cybersecurity | Web Security, Network Security, Malware Analysis |
-| 🌐 Networking | TCP/IP, IPv4, Subnetting, VLAN, Network Services |
-| 🐧 Infrastructure | Linux, Windows Server, System Administration |
-| ⛓️ Blockchain | Solidity, Smart Contracts, Testing |
+- 🤖 AI Engineering: LLM, AI Agents, RAG, Tool Calling.
+- ⚙️ Automation: Python, APIs, Workflow Automation.
+- 🔐 Cybersecurity: Network Security, Web Security, Malware Analysis.
+- 🌐 Networking: TCP/IP, Subnetting, VLAN, DNS, DHCP.
+- 🐧 Infrastructure: Linux, Windows Server, System Administration.
+- ⛓️ Blockchain: Solidity, Smart Contracts.
 
 ---
 
 ## 💻 Tech Stack
-## 🌐 Socials
-
-<p align="center">
-
-<a href="https://linkedin.com/in/phi-hoang-nguyen-ha-076310356">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://youtube.com/@TechHub_Security">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-</a>
-
-<a href="mailto:nguyenhaphihoang2803@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
 
 ### 👨‍💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
+  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
+</p>
 
 ### 🌐 Web Development & Frameworks
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+</p>
 
 ### 🤖 AI & Automation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white">
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white">
+</p>
 
-`AI Agents` · `LLM` · `Tool Calling` · `Agentic Workflows` · `REST APIs` · `Workflow Automation`
+`LLM` · `AI Agents` · `RAG` · `Prompt Engineering` · `Tool Calling` · `Agentic Workflows` · `REST APIs` · `Workflow Automation`
 
 ### 🐧 Linux, Networking & Infrastructure
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+**Operating Systems**
 
-`TCP/IP` · `VLAN` · `Routing` · `DNS` · `DHCP` · `System Administration`
+<p>
+  <img src="https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows_10-0078D6?style=for-the-badge&logo=windows10&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows_XP-5E5E5E?style=for-the-badge&logo=windowsxp&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows_Server_2012--2025-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white">
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white">
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white">
+</p>
+
+**Infrastructure & Networking**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white">
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white">
+</p>
+
+`TCP/IP` · `IPv4/IPv6` · `Subnetting` · `VLAN` · `Routing` · `Switching` · `DNS` · `DHCP` · `NAT` · `SSH` · `Firewall`
 
 ### 🔐 Cybersecurity
 
-`Network Security` · `Web Security` · `Malware Analysis` · `Digital Forensics` · `OSINT` · `YARA` · `Security Testing`
+**Programming for Security**
+
+`Python` · `C` · `C++` · `C#` · `Java` · `JavaScript` · `PHP` · `SQL` · `Bash` · `PowerShell` · `Go` · `Rust` · `Assembly`
+
+**Security Domains**
+
+`Network Security` · `Web Security` · `Application Security` · `Malware Analysis` · `Digital Forensics` · `Penetration Testing` · `Vulnerability Assessment` · `Reverse Engineering` · `Cryptography` · `OSINT` · `Incident Response` · `Threat Intelligence`
+
+**Security Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge">
+  <img src="https://img.shields.io/badge/YARA-800000?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Ghidra-000000?style=for-the-badge">
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Hashcat-333333?style=for-the-badge">
+</p>
 
 ### ⛓️ Blockchain Development
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
+  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black">
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white">
+  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge">
+</p>
 
-`Smart Contracts` · `Hardhat` · `Automated Testing` · `Evidence Integrity`
+`Smart Contracts` · `Ethereum` · `Web3` · `Blockchain Fundamentals` · `Automated Testing`
 
 ### 🛠️ Tools & Version Control
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white">
+  <img src="https://img.shields.io/badge/CMD-000000?style=for-the-badge&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
+  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.shion.dev/api?username=HoangNguyen2803&show_icons=true&theme=dark&hide_border=true"
-    height="170"
-    alt="GitHub statistics"
-  />
-  <img
-    src="https://github-readme-stats.shion.dev/api/top-langs/?username=HoangNguyen2803&layout=compact&theme=dark&hide_border=true"
-    height="170"
-    alt="Most used programming languages"
-  />
+  <img src="https://github-readme-stats.shion.dev/api?username=HoangNguyen2803&show_icons=true&theme=dark&hide_border=true" height="170" alt="GitHub statistics">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=HoangNguyen2803&layout=compact&theme=dark&hide_border=true" height="170" alt="Most used languages">
 </p>
 
 ---
@@ -238,35 +180,18 @@ Thực hành cấu hình hạ tầng mạng, quản trị hệ thống và kiể
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://facebook.com/Hoangnguyen28032006">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
-  <a href="https://instagram.com/hoangnguyen12241">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://linkedin.com/in/phi-hoang-nguyen-ha-076310356">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.tiktok.com/@hoang.12388">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-  </a>
-  <a href="https://youtube.com/@TechHub_Security">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="mailto:nguyenhaphihoang2803@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <a href="https://facebook.com/Hoangnguyen28032006"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
+  <a href="https://instagram.com/hoangnguyen12241"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://linkedin.com/in/phi-hoang-nguyen-ha-076310356"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@hoang.12388"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://youtube.com/@TechHub_Security"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:nguyenhaphihoang2803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Building skills, one project at a time.</i>
-</p>
+<p align="center"><i>Building skills, one project at a time.</i></p>
 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=flat-square&color=blue"
-    alt="Profile views"
-  />
+  <img src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=flat-square&color=blue" alt="Profile views">
 </p>
