@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Ho%C3%A0ng+Nguy%E1%BB%85n!;Sinh+vi%C3%AAn+An+ninh+m%E1%BA%A1ng+%7C+Python+%26+Security+Tools;X%C3%A2y+d%E1%BB%B1ng+c%C3%B4ng+c%E1%BB%A5+b%E1%BA%A3o+m%E1%BA%ADt+%26+Blockchain" alt="Typing SVG" />
+</div>
+
 # 👋 Xin chào! Tôi là Hoàng
 
 <p align="center">
@@ -16,13 +20,13 @@
 
 ---
 
-## 💫 About Me
+## 💫 About Me - Giới Thiệu Ngắn
 
-👋 Tôi là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng** tại **Trường Đại học Gia Định (GDU)**.
-
-💻 Yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển giải pháp công nghệ.
-
-🤖 Hiện đang tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity**.
+- Tôi là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng** tại **Trường Đại học Gia Định (GDU)**.
+- Đang theo học chuyên ngành **An ninh mạng (Cybersecurity)** tại TP. Hồ Chí Minh.
+- Tập trung phát triển các công cụ CLI bằng **Python**, ứng dụng **Blockchain** vào xác thực dữ liệu và thiết kế giao diện web hiện đại.
+- Yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển giải pháp công nghệ.
+- Hiện đang tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity**.
 
 🎯 Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm thực tế và tạo ra những hệ thống hữu ích, đáng tin cậy.
 
@@ -43,7 +47,7 @@
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech Stack - Công nghệ & Công cụ
 
 ### 👨‍💻 Programming Languages
 
