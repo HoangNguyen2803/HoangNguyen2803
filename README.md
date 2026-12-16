@@ -7,10 +7,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Hoang!;IT+Student+%7C+Cybersecurity;Python+%26+Network+Security;Building+Security+Tools+%26+Blockchain+Projects" alt="Typing SVG" />
 </div>
 
-# 👋 Xin chào! Tôi là Hoàng
+# Xin chào! Tôi là Hoàng
 
 <p align="center">
-  <strong>🤖 AI Agent • 🔐 Cybersecurity • ⚙️ Automation</strong>
+  <strong>AI Agent • Cybersecurity • Automation</strong>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-1E40AF?style=for-the-badge&logo=linux&logoColor=white"/>
 </div>
 
-## 💫 About Me - Giới Thiệu Ngắn
+## About Me - Giới Thiệu Ngắn
 
 - Tôi là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng** tại **Trường Đại học Gia Định (GDU)**.
 - Đang theo học chuyên ngành **An ninh mạng (Cybersecurity)** tại TP. Hồ Chí Minh.
@@ -36,7 +36,7 @@
 - Yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển giải pháp công nghệ.
 - Hiện đang tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity**.
 
-🎯 Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm thực tế và tạo ra những hệ thống hữu ích, đáng tin cậy.
+Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm thực tế và tạo ra những hệ thống hữu ích, đáng tin cậy.
 
 **Analyze → Plan → Execute → Monitor → Improve**
 
@@ -44,20 +44,20 @@
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
-- 🤖 AI Engineering: LLM, AI Agents, RAG, Tool Calling.
-- ⚙️ Automation: Python, APIs, Workflow Automation.
-- 🔐 Cybersecurity: Network Security, Web Security, Malware Analysis.
-- 🌐 Networking: TCP/IP, Subnetting, VLAN, DNS, DHCP.
-- 🐧 Infrastructure: Linux, Windows Server, System Administration.
-- ⛓️ Blockchain: Solidity, Smart Contracts.
+-  AI Engineering: LLM, AI Agents, RAG, Tool Calling.
+-  Automation: Python, APIs, Workflow Automation.
+-  Cybersecurity: Network Security, Web Security, Malware Analysis.
+-  Networking: TCP/IP, Subnetting, VLAN, DNS, DHCP.
+-  Infrastructure: Linux, Windows Server, System Administration.
+-  Blockchain: Solidity, Smart Contracts.
 
 ---
 
-## 💻 Tech Stack - Công nghệ & Công cụ
+## Tech Stack - Công nghệ & Công cụ
 
-### 👨‍💻 Programming Languages
+### Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -75,7 +75,7 @@
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
 </p>
 
-### 🌐 Web Development & Frameworks
+### Web Development & Frameworks
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
@@ -87,7 +87,7 @@
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
 </p>
 
-### 🤖 AI & Automation
+### AI & Automation
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
@@ -98,7 +98,7 @@
 
 `LLM` · `AI Agents` · `RAG` · `Prompt Engineering` · `Tool Calling` · `Agentic Workflows` · `REST APIs` · `Workflow Automation`
 
-### 🐧 Linux, Networking & Infrastructure
+### Linux, Networking & Infrastructure
 
 **Operating Systems**
 
@@ -128,7 +128,7 @@
 
 `TCP/IP` · `IPv4/IPv6` · `Subnetting` · `VLAN` · `Routing` · `Switching` · `DNS` · `DHCP` · `NAT` · `SSH` · `Firewall`
 
-### 🔐 Cybersecurity
+### Cybersecurity
 
 **Programming for Security**
 
@@ -152,7 +152,7 @@
   <img src="https://img.shields.io/badge/Hashcat-333333?style=for-the-badge">
 </p>
 
-### ⛓️ Blockchain Development
+### Blockchain Development
 
 <p>
   <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
@@ -163,7 +163,7 @@
 
 `Smart Contracts` · `Ethereum` · `Web3` · `Blockchain Fundamentals` · `Automated Testing`
 
-### 🛠️ Tools & Version Control
+### Tools & Version Control
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
@@ -180,7 +180,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=HoangNguyen2803&show_icons=true&theme=dark&hide_border=true" height="170" alt="GitHub statistics">
@@ -189,7 +189,7 @@
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://facebook.com/Hoangnguyen28032006"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
@@ -222,6 +222,10 @@
 </p>
 
 <p align="center"><i>Building skills, one project at a time.</i></p>
+
+<p align="center">
+  <b>If you like my work, consider giving a ⭐ to the repositories you find useful.</b>
+</p>
 
 <div align="center">
   <img width="100%"
