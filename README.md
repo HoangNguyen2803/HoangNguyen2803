@@ -1,5 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Ho%C3%A0ng+Nguy%E1%BB%85n!;Sinh+vi%C3%AAn+An+ninh+m%E1%BA%A1ng+%7C+Python+%26+Security+Tools;X%C3%A2y+d%E1%BB%B1ng+c%C3%B4ng+c%E1%BB%A5+b%E1%BA%A3o+m%E1%BA%ADt+%26+Blockchain" alt="Typing SVG" />
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:0369A1,100:38BDF8&text=HOANG&fontColor=FFFFFF&fontSize=65&fontAlignY=55&desc=IT%20STUDENT%20%7C%20CYBERSECURITY&descSize=17&descAlignY=75&animation=fadeIn"
+       alt="Hoang Banner"/>
+</div>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Hoang!;IT+Student+%7C+Cybersecurity;Python+%26+Network+Security;Building+Security+Tools+%26+Blockchain+Projects" alt="Typing SVG" />
 </div>
 
 # 👋 Xin chào! Tôi là Hoàng
@@ -18,7 +23,10 @@
   <img src="https://img.shields.io/badge/Focus-Automation-E67E22?style=for-the-badge">
 </p>
 
----
+<div align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-1E40AF?style=for-the-badge&logo=linux&logoColor=white"/>
+</div>
 
 ## 💫 About Me - Giới Thiệu Ngắn
 
@@ -192,10 +200,31 @@
   <a href="mailto:nguyenhaphihoang2803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+
 ---
 
-<p align="center"><i>Building skills, one project at a time.</i></p>
+<div align="center">
+
+  <h3>✦ RANDOM THOUGHTS</h3>
+
+  <a href="https://github.com/Itz-Anya/Code-Quote">
+    <img src="https://codequote.vercel.app/api/quote.svg?theme=github&font=mono&width=700" width="90%" alt="Random Quote"/>
+  </a>
+
+  <sub>THINK • INSPIRE • CREATE</sub>
+
+</div>
+
+---
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=flat-square&color=blue" alt="Profile views">
 </p>
+
+<p align="center"><i>Building skills, one project at a time.</i></p>
+
+<div align="center">
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0F172A,55:075985,80:0284C7,100:38BDF8&height=190&section=footer&text=HOANG&fontSize=35&fontColor=E0F2FE&fontAlignY=50&desc=THINK%20SECURE.%20BUILD%20SMART.%20%E2%80%A2%20THANK%20YOU%20FOR%20VISITING!&descSize=12&descAlignY=72&animation=twinkling"
+       alt="HOANG - THINK SECURE. BUILD SMART. - Thank you for visiting!"/>
+</div>
