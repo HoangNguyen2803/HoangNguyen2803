@@ -1,13 +1,14 @@
-<div align="center">
+ <div align="center">
   <img width="100%"
        src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:0369A1,100:38BDF8&text=HOANG&fontColor=FFFFFF&fontSize=65&fontAlignY=55&desc=IT%20STUDENT%20%7C%20CYBERSECURITY&descSize=17&descAlignY=75&animation=fadeIn"
        alt="Hoang Banner"/>
 </div>
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Hoang!;IT+Student+%7C+Cybersecurity;Python+%26+Network+Security;Building+Security+Tools+%26+Blockchain+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Hoang!;IT+Student+%7C+Cybersecurity;Python+%26+Network+Security;Building+Security+Tools+%26+Blockchain+Projects" alt="Typing SVG"/>
 </div>
 
-# Xin chào! Tôi là Hoàng
+# Xin chào! Tôi là Hoàng 👋
 
 <p align="center">
   <strong>AI Agent • Cybersecurity • Automation</strong>
@@ -18,46 +19,59 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents-7B61FF?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-167D9A?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Focus-Automation-E67E22?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Focus-AI%20Agents-7B61FF?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-167D9A?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Automation-E67E22?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
-<div align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-1E40AF?style=for-the-badge&logo=linux&logoColor=white"/>
-</div>
+  <img src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=for-the-badge&color=blue&label=PROFILE+VIEWS"/>
+</p>
 
-## About Me - Giới Thiệu Ngắn
+---
 
-- Tôi là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng** tại **Trường Đại học Gia Định (GDU)**.
-- Đang theo học chuyên ngành **An ninh mạng (Cybersecurity)** tại TP. Hồ Chí Minh.
-- Tập trung phát triển các công cụ CLI bằng **Python**, ứng dụng **Blockchain** vào xác thực dữ liệu và thiết kế giao diện web hiện đại.
-- Yêu thích lập trình, an ninh mạng, quản trị hệ thống và phát triển giải pháp công nghệ.
-- Hiện đang tìm hiểu **AI Agents, Agentic Workflows, AI Automation và Cybersecurity**.
+## 👨‍💻 About Me – Giới thiệu
 
-Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm thực tế và tạo ra những hệ thống hữu ích, đáng tin cậy.
+Xin chào! Mình là **Hoàng**, sinh viên ngành **Công nghệ Thông tin**, chuyên ngành **An ninh mạng (Cybersecurity)** tại **Trường Đại học Gia Định (GDU)**, TP. Hồ Chí Minh.
 
-**Analyze → Plan → Execute → Monitor → Improve**
+Mình yêu thích lập trình, nghiên cứu bảo mật và xây dựng các giải pháp công nghệ có tính ứng dụng thực tế.
+
+### 🎯 What I Do
+
+- 🔐 Tìm hiểu và thực hành An ninh mạng, Network Security và Information Security.
+- 🐍 Phát triển các công cụ CLI và ứng dụng thực tế bằng Python.
+- 🤖 Khám phá AI Agents, Agentic Workflows và AI Automation.
+- ⛓️ Nghiên cứu ứng dụng Blockchain trong xác thực và bảo vệ tính toàn vẹn dữ liệu.
+- 🌐 Tìm hiểu quản trị hệ thống, mạng máy tính và phát triển Web.
+- ⚙️ Xây dựng các công cụ hỗ trợ tự động hóa và nâng cao hiệu quả công việc.
+
+### 🚀 My Goal
+
+Phát triển năng lực kỹ thuật, tích lũy kinh nghiệm thực hành và xây dựng những sản phẩm công nghệ hữu ích, an toàn, đáng tin cậy.
+
+<p align="center">
+  <strong>Analyze → Plan → Execute → Monitor → Improve</strong>
+</p>
 
 <p align="center"><i>Learn → Build → Experiment → Improve.</i></p>
 
 ---
 
-## Currently Learning
+## 📚 Currently Learning – Đang nghiên cứu
 
--  AI Engineering: LLM, AI Agents, RAG, Tool Calling.
--  Automation: Python, APIs, Workflow Automation.
--  Cybersecurity: Network Security, Web Security, Malware Analysis.
--  Networking: TCP/IP, Subnetting, VLAN, DNS, DHCP.
--  Infrastructure: Linux, Windows Server, System Administration.
--  Blockchain: Solidity, Smart Contracts.
+- 🤖 **AI Engineering:** LLM, AI Agents, RAG, Tool Calling.
+- ⚙️ **Automation:** Python, APIs, Workflow Automation.
+- 🔐 **Cybersecurity:** Network Security, Web Security, Malware Analysis.
+- 🌐 **Networking:** TCP/IP, Subnetting, VLAN, DNS, DHCP.
+- 🖥️ **Infrastructure:** Linux, Windows Server, System Administration.
+- ⛓️ **Blockchain:** Solidity, Smart Contracts, Ethereum.
 
 ---
 
-## Tech Stack - Công nghệ & Công cụ
+## 🛠️ Tech Stack – Công nghệ & Công cụ
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -75,7 +89,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
 </p>
 
-### Web Development & Frameworks
+### 🌐 Web Development & Frameworks
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
@@ -87,7 +101,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
 </p>
 
-### AI & Automation
+### 🤖 AI & Automation
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
@@ -98,7 +112,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
 
 `LLM` · `AI Agents` · `RAG` · `Prompt Engineering` · `Tool Calling` · `Agentic Workflows` · `REST APIs` · `Workflow Automation`
 
-### Linux, Networking & Infrastructure
+### 🐧 Linux, Networking & Infrastructure
 
 **Operating Systems**
 
@@ -128,7 +142,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
 
 `TCP/IP` · `IPv4/IPv6` · `Subnetting` · `VLAN` · `Routing` · `Switching` · `DNS` · `DHCP` · `NAT` · `SSH` · `Firewall`
 
-### Cybersecurity
+### 🔐 Cybersecurity
 
 **Programming for Security**
 
@@ -152,7 +166,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
   <img src="https://img.shields.io/badge/Hashcat-333333?style=for-the-badge">
 </p>
 
-### Blockchain Development
+### ⛓️ Blockchain Development
 
 <p>
   <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
@@ -163,7 +177,7 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
 
 `Smart Contracts` · `Ethereum` · `Web3` · `Blockchain Fundamentals` · `Automated Testing`
 
-### Tools & Version Control
+### 🔧 Tools & Version Control
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
@@ -180,26 +194,30 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Profile
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=HoangNguyen2803&show_icons=true&theme=dark&hide_border=true" height="170" alt="GitHub statistics">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=HoangNguyen2803&layout=compact&theme=dark&hide_border=true" height="170" alt="Most used languages">
+  <a href="https://github.com/HoangNguyen2803">
+    <img src="https://img.shields.io/badge/GitHub-HoangNguyen2803-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Learn • Build • Secure • Automate</i>
 </p>
 
 ---
 
-## Connect With Me
+## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://facebook.com/Hoangnguyen28032006"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
-  <a href="https://instagram.com/hoangnguyen12241"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://linkedin.com/in/phi-hoang-nguyen-ha-076310356"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.tiktok.com/@hoang.12388"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
-  <a href="https://youtube.com/@TechHub_Security"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="mailto:nguyenhaphihoang2803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://facebook.com/Hoangnguyen28032006"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://instagram.com/hoangnguyen12241"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://linkedin.com/in/phi-hoang-nguyen-ha-076310356"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.tiktok.com/@hoang.12388"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <a href="https://youtube.com/@TechHub_Security"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="mailto:nguyenhaphihoang2803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
-
 
 ---
 
@@ -218,10 +236,12 @@ Mục tiêu: Phát triển năng lực kỹ thuật, xây dựng sản phẩm th
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=flat-square&color=blue" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=HoangNguyen2803&style=flat-square&color=blue" alt="Profile views"/>
 </p>
 
-<p align="center"><i>Building skills, one project at a time.</i></p>
+<p align="center">
+  <i>Building skills, one project at a time.</i>
+</p>
 
 <p align="center">
   <b>If you like my work, consider giving a ⭐ to the repositories you find useful.</b>
